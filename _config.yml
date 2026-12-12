@@ -1,0 +1,39 @@
+# Site Jekyll + thème Just the Docs, utilisé tel quel.
+# Seule personnalisation : couleurs des titres (_sass/custom/custom.scss).
+title: Finances
+description: Notes publiées depuis Obsidian
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+
+lang: fr
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Haut de page"
+
+# Un retour à la ligne simple dans Obsidian = un retour à la ligne à l'écran
+kramdown:
+  input: GFM
+  hard_wrap: true
+
+relative_links:
+  enabled: true
+  collections: false
+
+# Encadrés « > [!note] » d'Obsidian
+callouts:
+  note:      { title: Note,      color: blue }
+  info:      { title: Info,      color: blue }
+  tip:       { title: Astuce,    color: green }
+  important: { title: Important, color: purple }
+  question:  { title: Question,  color: purple }
+  example:   { title: Exemple,   color: grey-lt }
+  abstract:  { title: Résumé,    color: grey-lt }
+  quote:     { title: Citation,  color: grey-lt }
+  warning:   { title: Attention, color: yellow }
+  danger:    { title: Danger,    color: red }
+
+exclude:
+  - README.md

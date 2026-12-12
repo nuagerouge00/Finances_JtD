@@ -1,0 +1,14 @@
+// Couleurs des titres H1 à H6 (palette reprise de Phinances)
+$coul-titre1: #2563eb; // bleu
+$coul-titre2: #16a34a; // vert
+$coul-titre3: #dc2626; // rouge
+$coul-titre4: #ea580c; // orange
+$coul-titre5: #ca8a04; // or
+$coul-titre6: #92400e; // marron
+
+.main-content h1 { color: $coul-titre1; }
+.main-content h2 { color: $coul-titre2; }
+.main-content h3 { color: $coul-titre3; }
+.main-content h4 { color: $coul-titre4; }
+.main-content h5 { color: $coul-titre5; }
+.main-content h6 { color: $coul-titre6; }
