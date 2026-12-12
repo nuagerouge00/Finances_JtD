@@ -6,7 +6,7 @@ parent: "Action 2027"
 
 # Comparaison garanti Prefon MAIF 2027
 
-Comparaison de deux façons de garantir une partie de l'épargne retraite : **Préfon-Retraite** (régime par points) et le **fonds euros du PER MAIF Responsable et Solidaire**. Complète [Etude_detaillee_produits_2027](../Action_2027/2_Etude_detaillee_produits_2027.md) (A.2 et A.4) ; état au 12/12/2026.
+Comparaison de deux façons de garantir une partie de l'épargne retraite : **Préfon-Retraite** (régime par points) et le **fonds euros du PER MAIF Responsable et Solidaire**. Complète [Étude détaillée des produits 2027](../Action_2027/2_Etude_detaillee_produits_2027.md) (A.2 et A.4) ; état au 12/12/2026.
 
 {: .info-title }
 > En une phrase
@@ -31,7 +31,7 @@ Comparaison de deux façons de garantir une partie de l'épargne retraite : **Pr
 ### Le coefficient d'âge : ce que l'étude détaillée avait oublié
 Les points achetés sont multipliés par un coefficient qui dépend de l'âge **au moment du versement** (annexe 1 de la notice 2026) : 1,00 à 18 ans, 0,74 à 40 ans, **0,715 à 45 ans, 0,710 à 50 ans, 0,705 à 55 ans, 0,700 à 60 ans**. À l'inverse, la rente est majorée si on la prend après 60 ans (1,06 à 64 ans, 1,09 à 65 ans).
 
-Conséquence : un euro versé rapporte une rente d'environ **3,8 à 3,9 % par an** pour un départ à 64 ans, et non 5,1 % comme indiqué jusqu'ici. J'ai corrigé [Etude_detaillee_produits_2027](../Action_2027/2_Etude_detaillee_produits_2027.md).
+Conséquence : un euro versé rapporte une rente d'environ **3,8 à 3,9 % par an** pour un départ à 64 ans, et non 5,1 % comme indiqué dans une première version de [Étude détaillée des produits 2027](../Action_2027/2_Etude_detaillee_produits_2027.md).
 
 | Âge au versement | Rente annuelle à 64 ans pour 1 € versé (valeurs 2026) |
 |---|---|
@@ -95,8 +95,8 @@ Trois âges de départ, pour couvrir plusieurs situations. Calcul avant impôt, 
 
 ---
 ## Sources
-- Notice Préfon-Retraite 2026 (`pieces_jointes_2027/Prefon`) : coefficients d'âge (annexe 1), coefficients d'anticipation et d'ajournement (art. 5.2.1), valeur de transfert (art. 8.2).
-- Notice PER MAIF 2026 (`pieces_jointes_2027/MAIF/PER_MAIF`) : formules de rente ; communiqué des taux MAIF 2025.
+- Notice Préfon-Retraite 2026 : coefficients d'âge (annexe 1), coefficients d'anticipation et d'ajournement (art. 5.2.1), valeur de transfert (art. 8.2).
+- Notice PER MAIF 2026 : formules de rente ; communiqué des taux MAIF 2025.
 - [Préfon – la solution Préfon-Retraite](https://www.prefon.fr/ma-retraite-de-fonctionnaire/la-solution-prefon-retraite.html) : valeurs du point 2026, +3,20 % sur le capital, couverture à 141,5 %, rente +116 % depuis 1990.
 - [L'investisseur long terme – avis Préfon](https://www.l-investisseur-long-terme.fr/prefon-retraite-avis/) : +2,57 % sur les rentes au 01/01/2026 (source tierce).
 - [Meilleurtaux – Préfon](https://placement.meilleurtaux.com/retraite/contrat-retraite/prefon/) : valeur de service 2025.

@@ -6,9 +6,9 @@ parent: "Action 2027"
 
 # Short list ESG 2027
 
-Short-list 2027 des **intermédiaires d'épargne** (banques, assureurs, courtiers, groupes) à faible risque de greenwashing. Elle remplace Short_List_ESG_old ; construite à partir de Synthese_Acteurs_ESG et de 10 Placements ESG, vérifiée par recherches web le 11/12/2026.
+Short-list 2027 des **intermédiaires d'épargne** (banques, assureurs, courtiers, groupes) à faible risque de greenwashing. Elle remplace une première short-list ; construite à partir d'une synthèse des acteurs ESG et de notes d'apprentissage personnelles (non publiées), vérifiée par recherches web le 11/12/2026.
 Chapitres 1-2 : les **acteurs**. Chapitre 3 : un **premier tamis des produits**, enveloppe par enveloppe, avant vérification détaillée.
-Les financements participatifs et les coopératives sont dans une note séparée : Impact_direct_2027.
+Les financements participatifs et les coopératives sont traités dans une note séparée (non publiée).
 
 **Lecture des colonnes**
 - *Conviction ESG* : jusqu'où l'engagement va réellement dans le métier de l'acteur.
@@ -17,7 +17,7 @@ Les financements participatifs et les coopératives sont dans une note séparée
 - *Contrainte* : ce qui empêche l'acteur d'abandonner son engagement sans coût (statut, contrôle externe, modèle économique).
 
 {: .note-title }
-> Solidité de l'acteur ≠ sécurité de ton épargne
+> Solidité de l'acteur ≠ sécurité de l'épargne
 >
 > Pour un courtier (Goodvest) ou une néobanque (Green-Got), l'argent est porté par un assureur ou une banque tiers. Si l'acteur disparaît, l'épargne est protégée. Ce qui est alors en jeu, c'est la continuité du service et de la politique ESG.
 
@@ -70,10 +70,10 @@ Limites : pour les particuliers, l'offre se résume encore à l'épargne (livret
 
 ##### MAIF
 Grande mutuelle d'assurance (1934), **société à mission depuis 2020**, tout comme sa filiale MAIF Vie. Un comité de mission suit les objectifs inscrits dans les statuts, et un **organisme tiers indépendant vérifie chaque année** leur respect (avis 2024-2025 publié). Le fonds euros porte le label Finansol, et toutes les UC sont labellisées.
-Limites : les labels utilisés (surtout ISR) ont les faiblesses vues au chapitre 10, et les fonds actifs coûtent cher. Les frais sur versement sont à clarifier : le chapitre 10 les dit supprimés, alors que le tableur du PER MAIF indique 2,40 %.
+Limites : les labels utilisés (surtout ISR) ont des faiblesses connues (exclusions souples, notation déclarative), et les fonds actifs coûtent cher. Les frais sur versement sont à clarifier : certaines sources les disent supprimés, alors que le tableur du PER MAIF indique 2,40 %.
 
 ##### UMR (COREM, PERIVIE)
-**Société anonyme à mission**, filiale du groupe VYV, spécialisée dans la retraite. Son statut à mission est confirmé par la fiche technique « Retraite en points » de tes pièces jointes. Environ 10,9 Md€ d'actifs, plus de 70 ans d'existence. Elle publie un rapport climat (dit « article 29 ») avec un objectif de poche d'investissement à impact.
+**Société anonyme à mission**, filiale du groupe VYV, spécialisée dans la retraite. Son statut à mission est confirmé par la fiche technique « Retraite en points » des documents consultés. Environ 10,9 Md€ d'actifs, plus de 70 ans d'existence. Elle publie un rapport climat (dit « article 29 ») avec un objectif de poche d'investissement à impact.
 Limites : la gouvernance mutualiste lui vient de son actionnaire VYV, pas de son propre statut. Et elle distribue via environ 50 partenaires, ce qui pose la question des rétrocessions.
 
 ##### Goodvest
@@ -85,7 +85,7 @@ Banque coopérative de l'économie sociale et solidaire (fondée en 1938), ratta
 Limites : les dépôts restent dans l'écosystème BPCE, qui n'a pas ces exclusions. Elle complète La Nef pour le compte courant et le crédit.
 
 ##### Groupe VYV / MGEN
-Premier groupe mutualiste français : 11,6 Md€ de chiffre d'affaires en 2025, environ 288 M€ de résultat net, 3,4 Md€ de fonds propres réglementaires pour MGEN. Solidité excellente. MGEN est **distributeur** ; l'assurance-vie MGEN Épargne Vie est portée par **MUTEX**, l'assureur du groupe VYV (fiche produit de décembre 2025 dans tes pièces jointes). UMR appartient au même groupe : choisir MGEN et UMR, c'est se concentrer sur VYV.
+Premier groupe mutualiste français : 11,6 Md€ de chiffre d'affaires en 2025, environ 288 M€ de résultat net, 3,4 Md€ de fonds propres réglementaires pour MGEN. Solidité excellente. MGEN est **distributeur** ; l'assurance-vie MGEN Épargne Vie est portée par **MUTEX**, l'assureur du groupe VYV (fiche produit de décembre 2025 dans les documents consultés). UMR appartient au même groupe : choisir MGEN et UMR, c'est se concentrer sur VYV.
 Limites : pas de statut à mission au niveau du groupe ni de MGEN, et un ESG fondé sur des labels ISR standards. Le groupe ne passe le filtre que grâce à la gouvernance mutualiste. L'absence de rétrocessions qu'on lui prêtait est **démentie** par le tableau des frais d'Épargne Vie : 0,56 à 1,03 % selon les types de fonds (voir § 3.2).
 
 ##### Préfon
@@ -93,14 +93,14 @@ Association créée par les syndicats de la fonction publique, gestionnaire du r
 Accès : agents publics (titulaires, contractuels, anciens agents) et leurs conjoints. Frais sur versement **abaissés à 1 % au 1er janvier 2026**, contre 2,05 % dans le cahier.
 
 ##### Green-Got
-Néobanque verte fondée en 2020, **établissement de paiement agréé en janvier 2026**. Les fonds des clients sont cantonnés au **Crédit Mutuel Arkéa**. Plus de 150 000 utilisateurs et ~150 M€ sous gestion fin 2025, B Corp. Elle a lancé en 2025 son propre fonds, « Green-Got Sustainable Future », **géré par Dorval AM, du groupe BPCE** (DIC dans tes pièces jointes) ; son assurance-vie est portée par Generali.
+Néobanque verte fondée en 2020, **établissement de paiement agréé en janvier 2026**. Les fonds des clients sont cantonnés au **Crédit Mutuel Arkéa**. Plus de 150 000 utilisateurs et ~150 M€ sous gestion fin 2025, B Corp. Elle a lancé en 2025 son propre fonds, « Green-Got Sustainable Future », **géré par Dorval AM, du groupe BPCE** (DIC dans les documents consultés) ; son assurance-vie est portée par Generali.
 Limites : plusieurs maillons de la chaîne n'ont aucune contrainte ESG forte, et la seule contrainte propre est le B Corp. Utile surtout comme compte courant engagé, faute de compte courant à La Nef.
 
 ---
 ## 3. Les produits, enveloppe par enveloppe — premier tamis
 
 **But** : un premier tri des produits proposés par les acteurs retenus, sur les axes habituels (risque, fonds euros, type de gestion, liquidité, rendement, frais). Chaque produit gardé sera vérifié en détail ensuite, documents contractuels à l'appui.
-**Fiabilité** : les chiffres viennent des documents officiels rangés dans `pieces_jointes_2027` quand ils existent (voir Inventaire_pieces_jointes_2027), sinon de comparateurs (signalé « source tierce »). Rendements 2025 nets de frais de gestion, avant prélèvements sociaux.
+**Fiabilité** : les chiffres viennent des documents officiels consultés (notices, tableaux de frais) quand ils existent, sinon de comparateurs (signalé « source tierce »). Rendements 2025 nets de frais de gestion, avant prélèvements sociaux.
 
 **Avis du premier tamis** : ✅ **à creuser** · 🔍 **à vérifier** (info manquante ou contradictoire) · ❌ **écarté** (avec la raison).
 
@@ -120,7 +120,7 @@ Limites : plusieurs maillons de la chaîne n'ont aucune contrainte ESG forte, et
 | **LEP** (toute banque) | Nul | — | Aucune | Totale | Supérieur au Livret A | Aucun | 🔍 Soumis à un plafond de revenus : éligibilité à vérifier |
 | **Livret B** (La Nef) | Très faible (dépôt bancaire, garanti à 100 000 €) | — | Aucune | Bonne | 0,10 à 0,50 % brut (source tierce, non datée), imposable | Aucun | ✅ Pour une poche « impact liquide » : rendement faible, mais chaque euro finance un projet publié |
 | **Compte à terme** (La Nef) | Très faible | — | Aucune | Bloqué sur la durée choisie | Taux 2026 non trouvé | Aucun | 🔍 Grille des taux particuliers à obtenir |
-| **Parts sociales** (La Nef) | Faible à modéré (capital de la banque) | — | Aucune | Faible (remboursement sur délai) | Rémunération votée en AG (premier versement depuis plus de 10 ans en 2025), imposable | Aucun | 🔍 Logique de sociétaire plus que de rendement ; voir aussi Impact_direct_2027 |
+| **Parts sociales** (La Nef) | Faible à modéré (capital de la banque) | — | Aucune | Faible (remboursement sur délai) | Rémunération votée en AG (premier versement depuis plus de 10 ans en 2025), imposable | Aucun | 🔍 Logique de sociétaire plus que de rendement |
 | **Livret Agir** (Crédit Coopératif) | Très faible | — | Aucune | Totale | 1,20 % brut jusqu'à 15 300 € (taux promotionnel), puis 0,05 à 0,20 % ; une partie des intérêts est donnée à une association (source tierce) | Aucun | ❌ Moins bon que le Livret A une fois imposé ; à garder seulement si tu veux donner via tes intérêts |
 
 ### 3.2 Assurance-vie
@@ -138,7 +138,7 @@ Limites : plusieurs maillons de la chaîne n'ont aucune contrainte ESG forte, et
 | Produit (acteur, assureur) | Risque | Fonds euros | Gestion | Liquidité | Rendement | Frais | Avis |
 |---|---|---|---|---|---|---|---|
 | **PERIVIE / PER Individuel** (UMR) | Fonds euros garanti + UC | ✅ **4,00 %** en 2025, le meilleur de la liste | Libre (2 000 € minimum) ou pilotée à horizon (150 €) | Bloqué jusqu'à la retraite (cas de déblocage légaux) | — | **2,5 % max sur versement** ; 0,60 %/an + 0,05 % (association) ; fonds pilotés 1,25 à 1,66 % (dont rétrocessions 0,60-0,72 %) ; transfert sortant 1 % les 5 premières années | ✅ À creuser : meilleur fonds euros. ⚠️ Fonds euros sans garantie du capital net de frais, 9 UC maison sans label (étude détaillée) |
-| **PER Responsable et Solidaire** (MAIF, assuré par MAIF Vie) | Fonds euros garanti + UC | ✅ Finansol, **3,05 %** en 2025 | Libre, pilotée à horizon, profilée | Bloqué | — | **2,40 % sur versement** (tableau 04/2025) ; 0,60 %/an ; fonds actions 1,45 % (dont rétrocessions 0,69 %) ; transfert sortant 0,60 % | ✅ À creuser. **Mise à jour : maif.fr annonce 0 % de frais sur versement du 01/10/2026 au 22/06/2027, puis de façon pérenne** (voir [Etude_detaillee_produits_2027](../Action_2027/2_Etude_detaillee_produits_2027.md)) |
+| **PER Responsable et Solidaire** (MAIF, assuré par MAIF Vie) | Fonds euros garanti + UC | ✅ Finansol, **3,05 %** en 2025 | Libre, pilotée à horizon, profilée | Bloqué | — | **2,40 % sur versement** (tableau 04/2025) ; 0,60 %/an ; fonds actions 1,45 % (dont rétrocessions 0,69 %) ; transfert sortant 0,60 % | ✅ À creuser. **Mise à jour : maif.fr annonce 0 % de frais sur versement du 01/10/2026 au 22/06/2027, puis de façon pérenne** (voir [Étude détaillée des produits 2027](../Action_2027/2_Etude_detaillee_produits_2027.md)) |
 | **Préfon-Retraite** (Préfon, assuré par CNP Retraite) | Faible : **la rente acquise ne peut pas baisser** ; capital = versements nets de frais, revalorisé | Non (régime par points) | Aucune (gestion collective) | Bloqué ; sortie en rente et/ou capital | Valeur de service du point 2026 : 0,10219 € (source tierce) ; rendement à calculer | **1 % sur versement** depuis 01/2026 ; ≤ 0,70 %/an + 2 % des produits financiers ; 0 sur les rentes ; transfert 1 % les 5 premières années | 🔍 Très bon rapport frais/garantie, **réservé aux agents publics et à leurs conjoints** |
 | **Retraite en points** (MGEN, régime COREM de l'UMR) | Pas de marché, mais la valeur du point dépend de l'équilibre du régime | Non (régime par points) | Aucune | Bloqué ; rente et/ou capital | À calculer à partir des valeurs d'achat et de service du point | **2 % sur versement** ; 0,37 %/an + 0,025 % ; rentes 1 % ; transfert 1 % les 5 premières années | ❌ Écarté dans l'étude détaillée : valeur du point réductible, héritier du CREF (rentes baissées en 2000), rente ~4 % des versements contre ~5,1 % chez Préfon |
 | **PER Goodvest** (assuré par Generali) | Surtout UC à risque | ❌ Aucun fonds euros (choix assumé : aucun support garanti jugé compatible avec l'Accord de Paris) | Pilotée uniquement | Bloqué | — | 0 % sur versement ; **1,55 à 1,75 %/an tout compris** | ✅ À creuser : sans frais d'entrée, c'est le PER ESG le moins pénalisant à l'entrée |
@@ -155,12 +155,12 @@ Limites : plusieurs maillons de la chaîne n'ont aucune contrainte ESG forte, et
 {: .question-title }
 > Le trou de la liste : le PEA en ETF
 >
-> Aucun acteur de la short-list ne propose un PEA bon marché en ETF (frais ~0,2 % par an). Le chapitre 10 avait conclu à un courtier « neutre » (outil sans conviction ESG) dans lequel on choisit soi-même des ETF exclusifs ou thématiques. À trancher : accepter un intermédiaire neutre pour le PEA (le choix ESG se faisant alors sur les ETF), ou rester dans la liste et payer plus cher.
+> Aucun acteur de la short-list ne propose un PEA bon marché en ETF (frais ~0,2 % par an). Une piste est un courtier « neutre » (outil sans conviction ESG) dans lequel on choisit soi-même des ETF exclusifs ou thématiques. À trancher : accepter un intermédiaire neutre pour le PEA (le choix ESG se faisant alors sur les ETF), ou rester dans la liste et payer plus cher.
 
 
 ### 3.5 Bilan du premier tamis
 
-Mis à jour après l'étude détaillée : [Etude_detaillee_produits_2027](../Action_2027/2_Etude_detaillee_produits_2027.md).
+Mis à jour après l'étude détaillée : [Étude détaillée des produits 2027](../Action_2027/2_Etude_detaillee_produits_2027.md).
 
 
 | Enveloppe | ✅ À creuser | 🔍 À vérifier | ❌ Écartés |
@@ -176,8 +176,8 @@ Mis à jour après l'étude détaillée : [Etude_detaillee_produits_2027](../Act
 | Acteur | Ce qui a changé | Leçon |
 |---|---|---|
 | **Helios** | Racheté à 100 % par **Younited**, spécialiste coté du crédit à la consommation (07/2025). Elle n'avait déjà aucune contrainte statutaire, et je ne trouve aucun engagement public sur le maintien de la politique « verte » des dépôts | Sans contrainte dans les statuts, un engagement ESG ne survit pas forcément à un changement d'actionnaire. C'est aussi le risque à surveiller chez Goodvest et Green-Got, financés par des fonds d'investissement |
-| **Terre de Liens, Coopérative Oasis, Enerfip, Lendosphere** | Déplacés dans Impact_direct_2027, avec deux ajouts : FEVE et Énergie Partagée | Autre logique : l'argent va directement à un projet, sans intermédiaire. Le greenwashing est faible grâce à la traçabilité, mais la liquidité et le risque de perte n'ont rien à voir avec ceux d'un livret ou d'une assurance-vie |
-| **LITA** | ~7 M€ perdus par 10 523 investisseurs dans Duralex (10/2026) ; Smala en redressement judiciaire | Impact réel ne veut pas dire capital protégé : le risque de perte est réel (détail dans Impact_direct_2027) |
+| **Terre de Liens, Coopérative Oasis, Enerfip, Lendosphere** | Déplacés dans une note séparée sur l'impact direct, avec deux ajouts : FEVE et Énergie Partagée | Autre logique : l'argent va directement à un projet, sans intermédiaire. Le greenwashing est faible grâce à la traçabilité, mais la liquidité et le risque de perte n'ont rien à voir avec ceux d'un livret ou d'une assurance-vie |
+| **LITA** | ~7 M€ perdus par 10 523 investisseurs dans Duralex (10/2026) ; Smala en redressement judiciaire | Impact réel ne veut pas dire capital protégé : le risque de perte est réel |
 | **Miimosa** | 95 projets en procédure collective au 24/11/2026 (source unique, à recouper) | L'agriculture est un secteur fragile ; le risque était sous-estimé (« Modéré ») |
 | **Garrigue** | Aucune information récente trouvée | On ne retient pas un acteur qu'on ne peut pas documenter |
 | **Ecofi** | Société de gestion (fabrique des fonds), pas un intermédiaire d'épargne | À reprendre quand on étudiera les produits, avec les autres sociétés de gestion (Mirova, Sycomore, Triodos IM…) |
@@ -186,7 +186,7 @@ Mis à jour après l'étude détaillée : [Etude_detaillee_produits_2027](../Act
 ---
 ## 5. Corrections par rapport à l'ancienne short-list
 - **Doublons** : Green-Got apparaissait deux fois ; le groupe VYV trois fois (VYV, MGEN, UMR). Désormais une ligne par acteur, avec le groupe indiqué.
-- **UMR** était rangée dans « syndicats et mutuelles pro » : c'est un assureur du groupe VYV (correction déjà faite dans le chapitre 10, non reportée dans la short-list).
+- **UMR** était rangée dans « syndicats et mutuelles pro » : c'est un assureur du groupe VYV.
 - **MGEN Épargne Vie** : l'assureur est MUTEX (VYV), et non MAIF Vie.
 - **Préfon** : assureur CNP Retraite, frais sur versement passés de 2,05 % à 1 % au 01/01/2026.
 - **Filtre** : l'ancien critère « 3 étoiles ou plus » laissait passer des acteurs notés « greenwashing modéré ». Ils restent dans la liste pour leur utilité, mais la colonne « Risque de greenwashing » les signale.
@@ -200,7 +200,7 @@ Mis à jour après l'étude détaillée : [Etude_detaillee_produits_2027](../Act
 - [ ] UMR PERIVIE : frais sur versement réellement appliqués (« 2,5 % maximum ») et liste des UC.
 - [ ] Goodvest : documents contractuels (frais, fonds euros, assureur de chaque contrat), existence d'un PEA.
 - [ ] Green-Got GG Planet : composition des profils et conditions du fonds Vertessima.
-- [ ] Préfon : valeurs officielles du point et taux de couverture (Retraite en points MGEN écartée dans [Etude_detaillee_produits_2027](../Action_2027/2_Etude_detaillee_produits_2027.md)).
+- [ ] Préfon : valeurs officielles du point et taux de couverture (Retraite en points MGEN écartée dans [Étude détaillée des produits 2027](../Action_2027/2_Etude_detaillee_produits_2027.md)).
 - [ ] Crédit Coopératif : grille tarifaire 2026 (livrets, PEA, courtage).
 - [ ] La Nef : taux 2026 du Livret B et des comptes à terme.
 - [ ] Trancher la question du PEA en ETF (§ 3.4).
@@ -218,5 +218,5 @@ Mis à jour après l'étude détaillée : [Etude_detaillee_produits_2027](../Act
 - Préfon : [Détective Banque – PER fonctionnaire](https://www.detective-banque.fr/epargne/per-fonctionnaire/) · [Charte ISR Préfon](https://www.prefon.fr/assets/files/publications/isr/charte-isr.pdf)
 - LITA / Duralex : [Journal de l'économie](https://www.journaldeleconomie.fr/duralex-10-523-epargnants-ont-investi-dans-la-reprise-de-la-verrerie-ils-viennent-de-perdre-7-millions-deuros-sans-recours-possible/)
 - Miimosa : [Kohen Avocats](https://kohenavocats.fr/?p=2176163) (source unique, à recouper)
-- Produits (documents officiels dans `pieces_jointes_2027`) : tableaux de frais MAIF ARS (06/2026) et PER (04/2025), communiqué taux MAIF 2025, fiches et tableau des frais MGEN Épargne Vie, notice et frais PER Individuel UMR, tableau des frais Retraite en points, notice Préfon-Retraite 2026, tableau des frais GG Planet (Generali, 08/2026).
+- Produits (documents officiels) : tableaux de frais MAIF ARS (06/2026) et PER (04/2025), communiqué taux MAIF 2025, fiches et tableau des frais MGEN Épargne Vie, notice et frais PER Individuel UMR, tableau des frais Retraite en points, notice Préfon-Retraite 2026, tableau des frais GG Planet (Generali, 08/2026).
 - Produits (sources tierces) : [Moneyvox – Goodvest](https://www.moneyvox.fr/epargne/goodvest) · [Signal Alpha – avis Goodvest](https://signal-alpha.fr/avis-goodvest/) · [Moneyvox – GG Planet](https://www.moneyvox.fr/epargne/green-got/green-got-assurance-vie) · [Moneyvox – PER Green-Got](https://www.moneyvox.fr/epargne/green-got/per) · [Francetransactions – Perivie](https://www.francetransactions.com/per-plan-epargne-retraite-206/peri-per-individuel/perivie-umr.html) · [Moneyvox – Livret Agir](https://www.moneyvox.fr/livret/agir-credit-cooperatif) · [CARAC – contrats fermés](https://www.carac.fr/information-precontractuelle-contrat-ferme-commercialisation) · [Moneyvox – Livret Nef](https://www.moneyvox.fr/livret/compte-livret-nef) · [info.gouv – Livret A au 01/08/2026](https://www.info.gouv.fr/public/index.php/actualite/augmentation-du-taux-du-livret-a-a-compter-du-1er-aout-2026) · [Previssima – point Préfon](https://www.previssima.fr/question-pratique/comment-calculer-sa-retraite-prefon.html) · [Moneyvox forum – taux Épargne Vie](https://www.moneyvox.fr/forums/fil/epargne-vie-vyv-mutex-ou-maif.54502/)

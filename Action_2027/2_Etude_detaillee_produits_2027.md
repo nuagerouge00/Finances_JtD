@@ -6,8 +6,8 @@ parent: "Action 2027"
 
 # Etude detaillee produits 2027
 
-Étude détaillée des produits retenus au premier tamis de [Short_list_ESG_2027](../Action_2027/1_Short_list_ESG_2027.md) (§ 3). Partie A : les PER. Partie B : les assurances-vie. Partie C : la souplesse de changement de formule.
-Documents utilisés : `pieces_jointes_2027` (voir Inventaire_pieces_jointes_2027), complétés par des recherches web le 11/12/2026. Les chiffres venant de comparateurs sont signalés « source tierce ».
+Étude détaillée des produits retenus au premier tamis de [Short-list ESG 2027](../Action_2027/1_Short_list_ESG_2027.md) (§ 3). Partie A : les PER. Partie B : les assurances-vie. Partie C : la souplesse de changement de formule.
+Documents utilisés : documents officiels des assureurs (notices, tableaux de frais), complétés par des recherches web le 11/12/2026. Les chiffres venant de comparateurs sont signalés « source tierce ».
 
 **Axes étudiés pour chaque produit** : risque et garanties · fonds euros · type de gestion · **souplesse (changer de formule)** · liquidité et sortie · rendement · frais · qualité ESG du contenu.
 
@@ -59,9 +59,9 @@ Contrat collectif souscrit par l'association GERP Futurs Solidaires auprès de *
 | **Risque / garanties** | Fonds euros **avec garantie du capital** (sommes versées nettes de frais). UC sans garantie |
 | **Fonds euros** | Label Finansol (une part va à des projets solidaires). **2,5 % (2023), 3,00 % (2024), 3,05 % (2025)** nets de frais de gestion |
 | **Gestion** | 3 formules : libre ; gestion à horizon (profils prudent, équilibré, dynamique, sécurisation progressive les 20 dernières années) ; gestion profilée constante (mêmes profils, répartition fixe) |
-| **Contenu UC** | 14 UC + le fonds euros. **100 % des UC labellisées** ISR, Finansol ou Greenfin. Ton tableur les détaille : monétaire, obligations vertes, actions transition climat et sociale, Insertion Emplois, Triodos, un fonds d'énergies renouvelables non coté (bloqué 4 ans), un fonds immobilier bas carbone (sortie non garantie) |
+| **Contenu UC** | 14 UC + le fonds euros. **100 % des UC labellisées** ISR, Finansol ou Greenfin. Un tableur d'analyse les détaille : monétaire, obligations vertes, actions transition climat et sociale, Insertion Emplois, Triodos, un fonds d'énergies renouvelables non coté (bloqué 4 ans), un fonds immobilier bas carbone (sortie non garantie) |
 | **Liquidité / sortie** | Bloqué (cas légaux). Rente et/ou capital. Transfert sortant 0,60 % |
-| **Rendement** | Fonds actions sur 5 ans : de +4 à +6 %/an pour les actions européennes, +13 %/an pour la tech (ton tableur, DIC 2025) ; obligations proches de 0 % |
+| **Rendement** | Fonds actions sur 5 ans : de +4 à +6 %/an pour les actions européennes, +13 %/an pour la tech (DIC 2025) ; obligations proches de 0 % |
 | **Frais** | Sur versement : **2,40 % (ponctuel) / 2,20 % (programmé)** selon le tableau du 02/06/2026, dégressif au-delà de 30 000 €. ⭐ **Mais maif.fr annonce 0 % de frais sur versement du 01/10/2026 au 22/06/2027, puis une suppression pérenne à partir du 23/06/2027.** Annuel : 0,60 % ; profils pilotés 1,39 % (dont rétrocessions ~0,67 %) ; fonds actions 1,46 % en moyenne ; rentes 1,50 % ; arbitrage 15 € au-delà du premier |
 | **ESG** | Le meilleur contenu de la liste côté assureurs : tout est labellisé, avec une vraie poche solidaire. Ce sont des labels (ISR surtout), pas une analyse climat propre |
 
@@ -99,7 +99,7 @@ Contrat collectif souscrit par l'association GERP Futurs Solidaires auprès de *
 | **Gestion** | Aucune : gestion collective d'environ 18 Md€ |
 | **Liquidité / sortie** | Bloqué (cas légaux du PER). **« PER à la carte » depuis 2026** : à la retraite, tout ou partie en rente (une seule fois) et/ou en capital, éventuellement fractionné ; la part non liquidée continue d'être revalorisée. Transfert : 1 % les 5 premières années, puis 0 % |
 | **Valeur en capital** | La valeur de transfert / capital = versements nets de frais, revalorisés par un indice annuel **positif ou nul**. ⚠️ Exception (art. 8.2) : si le régime passe sous un coefficient de couverture de 1,1, cette valeur peut être **réduite, au maximum de 15 %**. La rente, elle, reste non réductible |
-| **Rendement** | Se lit en « rente par euro versé ». Au 01/01/2025, valeur d'achat du point 1,9413 € et valeur de service 0,09963 €, mais chaque versement est aussi multiplié par un **coefficient d'âge** (≈ 0,71 entre 45 et 55 ans) : la rente annuelle à 64 ans est d'environ **3,8 à 3,9 % de la somme versée** (et non 5,1 % comme je l'avais d'abord écrit ; voir [Comparaison_garanti_Prefon_MAIF_2027](../Action_2027/3_Comparaison_garanti_Prefon_MAIF_2027.md)). Valeur de service 2026 : 0,10219 € (+2,6 %) |
+| **Rendement** | Se lit en « rente par euro versé ». Au 01/01/2025, valeur d'achat du point 1,9413 € et valeur de service 0,09963 €, mais chaque versement est aussi multiplié par un **coefficient d'âge** (≈ 0,71 entre 45 et 55 ans) : la rente annuelle à 64 ans est d'environ **3,8 à 3,9 % de la somme versée** (et non 5,1 % comme indiqué dans une première version ; voir [Comparaison Préfon / fonds euros MAIF](../Action_2027/3_Comparaison_garanti_Prefon_MAIF_2027.md)). Valeur de service 2026 : 0,10219 € (+2,6 %) |
 | **Frais** | **1 % sur versement** (contre 2,05 % avant 2026) ; ≤ 0,70 %/an + 2 % des produits financiers ; **0 % sur les rentes** |
 | **ESG** | Charte ISR syndicale, appliquée par de grands assureurs commerciaux. Faible maîtrise |
 | **Accès** | **Agents publics** (titulaires, contractuels, anciens agents) et leurs conjoints |
@@ -108,7 +108,7 @@ Contrat collectif souscrit par l'association GERP Futurs Solidaires auprès de *
 **Points forts** : la garantie la plus solide de la liste (rente qui ne peut pas baisser) ; frais parmi les plus bas (1 % d'entrée, 0 % sur les rentes) ; zéro temps de gestion ; sortie en capital désormais possible.
 **Points faibles** : aucune maîtrise ESG (charte syndicale appliquée par CNP, Axa, Groupama, Allianz) ; logique « rente » : la valeur en capital progresse lentement (indice prudent) et peut être réduite de 15 % au plus en cas de sous-couverture ; rendement en capital inconnu tant qu'on n'a pas l'indice de revalorisation.
 **Questions ouvertes** : simulation de rente et de valeur en capital selon l'âge de chacun (espace client Préfon) ; indice de revalorisation 2024-2025 et coefficient de couverture actuel.
-**Verdict** : ✅ **candidat sérieux pour la poche garantie du PER**, à comparer au fonds euros MAIF ou UMR : il protège mieux la rente, mais il est moins souple et moins ESG. Comparaison chiffrée : [Comparaison_garanti_Prefon_MAIF_2027](../Action_2027/3_Comparaison_garanti_Prefon_MAIF_2027.md).
+**Verdict** : ✅ **candidat sérieux pour la poche garantie du PER**, à comparer au fonds euros MAIF ou UMR : il protège mieux la rente, mais il est moins souple et moins ESG. Comparaison chiffrée : [Comparaison Préfon / fonds euros MAIF](../Action_2027/3_Comparaison_garanti_Prefon_MAIF_2027.md).
 
 ## A.5 MGEN — Retraite en points (régime COREM de l'UMR)
 
@@ -162,7 +162,7 @@ Contrat collectif souscrit par l'association GERP Futurs Solidaires auprès de *
 | **3. Préfon + Goodvest** | Préfon | PER Goodvest | Très faible | Moyenne : Goodvest toujours piloté |
 | 4. UMR + Goodvest | Fonds euros UMR | PER Goodvest | Faible | Faible : UMR une fois par an |
 
-L'option 1 est la plus simple pour démarrer sans savoir encore quelle part garder en garanti : on commence en gestion pilotée, puis on passe en gestion libre si tu en as le temps (ou l'inverse). On peut ensuite ajouter Préfon pour sécuriser une rente, sans rien défaire. Avoir plusieurs PER ne change rien à la déduction, qui se calcule au niveau du foyer.
+L'option 1 est la plus simple pour démarrer sans savoir encore quelle part garder en garanti : on commence en gestion pilotée, puis on passe en gestion libre si l'on en a le temps (ou l'inverse). On peut ensuite ajouter Préfon pour sécuriser une rente, sans rien défaire. Avoir plusieurs PER ne change rien à la déduction, qui se calcule au niveau du foyer.
 
 ---
 # Partie B — Les assurances-vie
@@ -225,7 +225,7 @@ Deux contrats au choix, tous deux en gestion pilotée.
 | **Frais** | 0 % sur versement, arbitrage, sortie et transfert ; versement initial 500 € ; UC ≤ 1,60 %/an (enveloppe + mandat) **+ frais des fonds** (~0,84 % en moyenne pour les fonds actions) ; fonds euros ≤ 0,75 % |
 | **ESG** | Bon niveau d'intention, mais chaîne Generali + Dorval-BPCE ; seule contrainte propre : B Corp |
 
-**Verdict** : 🔍 **en retrait par rapport à Goodvest** : même fonds euros mais moins souple (cloisonné dans un portefeuille), frais totaux plus élevés (environ 2,4 %/an en actions), et ESG moins rigoureux. À garder seulement si tu ouvres un compte courant Green-Got et veux tout regrouper.
+**Verdict** : 🔍 **en retrait par rapport à Goodvest** : même fonds euros mais moins souple (cloisonné dans un portefeuille), frais totaux plus élevés (environ 2,4 %/an en actions), et ESG moins rigoureux. À garder seulement si l'on ouvre un compte courant Green-Got et veut tout regrouper.
 
 ## B.4 MGEN — Épargne Vie (MUTEX)
 
@@ -267,7 +267,7 @@ Deux contrats au choix, tous deux en gestion pilotée.
 | En retrait | Green-Got GG Planet | Même fonds euros que Goodvest mais cloisonné, frais plus élevés |
 | Écarté | MGEN Épargne Vie | Frais d'entrée, contenu peu ESG, rétrocessions élevées |
 
-**Sans assurance-vie existante** : le compteur fiscal des 8 ans part de la **date du premier versement**, pas du montant. Ouvrir dès que possible un contrat **chacun**, même avec une petite somme, fait gagner du temps sans engager la stratégie : on choisira la gestion et les montants plus tard.
+**Si l'on n'a pas encore d'assurance-vie** : le compteur fiscal des 8 ans part de la **date du premier versement**, pas du montant. Ouvrir dès que possible un contrat **par personne**, même avec une petite somme, fait gagner du temps sans engager la stratégie : on choisira la gestion et les montants plus tard.
 
 **Pour gérer une partie soi-même** :
 - **MAIF + Goodvest** : un contrat MAIF en gestion libre et un contrat Goodvest piloté. On compare les deux en vrai, et on fait varier les versements annuels selon le temps qu'on a.
@@ -275,7 +275,7 @@ Deux contrats au choix, tous deux en gestion pilotée.
 
 ⏰ L'offre Goodvest (3 % garantis en 2026-2027 sur le fonds euros) vaut pour les dossiers reçus **avant le 31/12/2026** : c'est trop court pour une décision réfléchie, ne pas se laisser presser par elle.
 
-**Pour les enfants** (17 et 20 ans) : un contrat MAIF à leur nom dès 30 € pour prendre date fiscalement (le compteur des 8 ans). Pour le PEA du plus âgé, voir la question ouverte en § 3.4 de [Short_list_ESG_2027](../Action_2027/1_Short_list_ESG_2027.md).
+**Pour des enfants majeurs ou proches de la majorité** : un contrat MAIF à leur nom dès 30 € pour prendre date fiscalement (le compteur des 8 ans). Pour un PEA, voir la question ouverte en § 3.4 de [Short-list ESG 2027](../Action_2027/1_Short_list_ESG_2027.md).
 
 ---
 # Partie C — Souplesse : pouvoir changer de formule
@@ -293,7 +293,7 @@ Deux contrats au choix, tous deux en gestion pilotée.
 ---
 ## Questions ouvertes
 - [ ] **Horizons et montants annuels**, par personne : plus tard.
-- [ ] **Part garantie / part actions** : à construire ; la comparaison Préfon / fonds euros MAIF est dans [Comparaison_garanti_Prefon_MAIF_2027](../Action_2027/3_Comparaison_garanti_Prefon_MAIF_2027.md).
+- [ ] **Part garantie / part actions** : à construire ; la comparaison Préfon / fonds euros MAIF est dans [Comparaison Préfon / fonds euros MAIF](../Action_2027/3_Comparaison_garanti_Prefon_MAIF_2027.md).
 - [ ] **Temps de gestion** : commencer piloté et basculer en libre plus tard, ou ouvrir d'emblée deux contrats ?
 
 ## Documents à obtenir pour finaliser
@@ -304,7 +304,7 @@ Deux contrats au choix, tous deux en gestion pilotée.
 
 ---
 ## Sources
-- Documents officiels (`pieces_jointes_2027`) : notice PER MAIF 2026 et tableau des frais du 02/06/2026 ; notice et tableau des frais ARS (06/2026) ; communiqués des taux MAIF 2024 et 2025 ; notice et frais PER Individuel UMR ; notice 01/2026, brochure et frais Retraite en points ; notice Préfon-Retraite 2026 ; tableau des frais GG Planet (Generali, 08/2026) ; fiche produit, flyer et tableau des frais MGEN Épargne Vie.
+- Documents officiels : notice PER MAIF 2026 et tableau des frais du 02/06/2026 ; notice et tableau des frais ARS (06/2026) ; communiqués des taux MAIF 2024 et 2025 ; notice et frais PER Individuel UMR ; notice 01/2026, brochure et frais Retraite en points ; notice Préfon-Retraite 2026 ; tableau des frais GG Planet (Generali, 08/2026) ; fiche produit, flyer et tableau des frais MGEN Épargne Vie.
 - MAIF PER 0 % : [Votre épargne 2026 (maif.fr)](https://www.maif.fr/votre-epargne-2026-assurance-vie-et-epargne-retraite) · [Boursedescrédits – PER MAIF](https://www.boursedescredits.com/guide-maif-per-responsable-solidaire-avis-frais-supports-conditions-sortie-6605.php)
 - UMR : [Francetransactions – Perivie (historique des taux)](https://www.francetransactions.com/per-plan-epargne-retraite-206/peri-per-individuel/perivie-umr.html) · [Profession CGP – fonds euros 2025](https://www.professioncgp.com/article/les-acteurs/actu/fonds-euros-des-taux-compris-entre-2-70-et-3-40.html)
 - Goodvest : [Moneyvox – PER Goodvest](https://www.moneyvox.fr/epargne/goodvest/per-goodvest) · [Investimieux – avis PER Goodvest](https://investimieux.com/avis-per-goodvest/) · [Moneyvox – fonds euros Goodvest à 3 %](https://www.moneyvox.fr/assurance-vie/actualites/109747/assurance-vie-goodvest-un-nouveau-fonds-en-euros-sans-energies-fossiles-avec-un-rendement-minimum-de-3) · [Comparateurbanque – Vertessima](https://www.comparateurbanque.com/meilleurs-placements/assurance-vie/goodvest-vertessima-fonds-euro-vert/) · [Signal Alpha – avis Goodvest](https://signal-alpha.fr/avis-goodvest/)
